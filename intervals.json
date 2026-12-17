@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:17:05.720688",
+  "generated_at": "2026-12-17T07:34:55.180690",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
@@ -877,6 +877,120 @@
           "zone": 1,
           "training_load": 3.2743928,
           "decoupling": -40.682224
+        }
+      ]
+    },
+    {
+      "activity_id": "i223763798",
+      "date": "2026-12-16",
+      "type": "VirtualRide",
+      "name": "Zwift - The Epiloch in Scotland",
+      "interval_summary": [
+        "1x 7m53s 211w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 384,
+          "avg_power": 166,
+          "max_power": 225,
+          "avg_hr": 136,
+          "max_hr": 150,
+          "avg_cadence": 91.75781,
+          "zone": 1,
+          "training_load": 5.3960967,
+          "decoupling": -5.6272244
+        },
+        {
+          "type": "WORK",
+          "label": "473s@211w95rpm",
+          "duration_secs": 473,
+          "avg_power": 211,
+          "max_power": 302,
+          "avg_hr": 155,
+          "max_hr": 160,
+          "avg_cadence": 94.6871,
+          "zone": 3,
+          "training_load": 9.918608,
+          "decoupling": 0.07121383
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 109,
+          "avg_power": 166,
+          "max_power": 328,
+          "avg_hr": 156,
+          "max_hr": 161,
+          "avg_cadence": 76.38532,
+          "zone": 1,
+          "training_load": 2.3290129,
+          "decoupling": 34.43988
+        }
+      ]
+    },
+    {
+      "activity_id": "i223761970",
+      "date": "2026-12-16",
+      "type": "VirtualRide",
+      "name": "Zwift - Richmond Circuit in Richmond",
+      "interval_summary": [
+        "1x 9m38s 168w",
+        "1x 21m 233w",
+        "1x 4m20s 297w",
+        "1x 2m34s 75w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "578s@168w88rpm",
+          "duration_secs": 578,
+          "avg_power": 168,
+          "max_power": 202,
+          "avg_hr": 123,
+          "max_hr": 151,
+          "avg_cadence": 88.40658,
+          "zone": 1,
+          "training_load": 8.448746,
+          "decoupling": -10.738765
+        },
+        {
+          "type": "WORK",
+          "label": "1260s@233w96rpm",
+          "duration_secs": 1260,
+          "avg_power": 233,
+          "max_power": 305,
+          "avg_hr": 158,
+          "max_hr": 168,
+          "avg_cadence": 96.115875,
+          "zone": 4,
+          "training_load": 31.915396,
+          "decoupling": 1.7825363
+        },
+        {
+          "type": "WORK",
+          "label": "260s@297w92rpm",
+          "duration_secs": 260,
+          "avg_power": 297,
+          "max_power": 305,
+          "avg_hr": 175,
+          "max_hr": 180,
+          "avg_cadence": 92.24231,
+          "zone": 7,
+          "training_load": 11.06382,
+          "decoupling": 6.079884
+        },
+        {
+          "type": "WORK",
+          "label": "154s@75w75rpm",
+          "duration_secs": 154,
+          "avg_power": 75,
+          "max_power": 178,
+          "avg_hr": 142,
+          "max_hr": 178,
+          "avg_cadence": 75.1039,
+          "zone": 1,
+          "training_load": 1.0694444,
+          "decoupling": -97.15505
         }
       ]
     }
