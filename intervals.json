@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:59:05.698036",
+  "generated_at": "2026-12-18T07:59:51.252004",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
@@ -991,6 +991,44 @@
           "zone": 1,
           "training_load": 1.0694444,
           "decoupling": -97.15505
+        }
+      ]
+    },
+    {
+      "activity_id": "i224275318",
+      "date": "2026-12-17",
+      "type": "VirtualRide",
+      "name": "Zwift - 4 x 4 Min Lightning Laps in Watopia",
+      "interval_summary": [
+        "1x 10m29s 175w",
+        "1x 35m56s 204w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "629s@175w86rpm",
+          "duration_secs": 629,
+          "avg_power": 175,
+          "max_power": 372,
+          "avg_hr": 117,
+          "max_hr": 139,
+          "avg_cadence": 85.535774,
+          "zone": 2,
+          "training_load": 9.508533,
+          "decoupling": -3.980476
+        },
+        {
+          "type": "WORK",
+          "label": "2156s@204w91rpm",
+          "duration_secs": 2156,
+          "avg_power": 204,
+          "max_power": 340,
+          "avg_hr": 144,
+          "max_hr": 166,
+          "avg_cadence": 90.91095,
+          "zone": 3,
+          "training_load": 53.677288,
+          "decoupling": 0.8892375
         }
       ]
     }
