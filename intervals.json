@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:37:14.471165",
+  "generated_at": "2026-12-19T17:55:25.112572",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
@@ -1029,6 +1029,89 @@
           "zone": 3,
           "training_load": 53.677288,
           "decoupling": 0.8892375
+        }
+      ]
+    },
+    {
+      "activity_id": "i224965172",
+      "date": "2026-12-19",
+      "type": "VirtualRide",
+      "name": "Zwift - Race: Stage 2 - ZRacing - Halo Series - Kaze Kicker (D)",
+      "interval_summary": [
+        "1x 36s 264w",
+        "2x 4m41s 250w",
+        "1x 4m42s 296w",
+        "1x 8m26s 225w",
+        "1x 7m32s 184w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "36s@264w93rpm",
+          "duration_secs": 36,
+          "avg_power": 264,
+          "max_power": 526,
+          "avg_cadence": 93.02778,
+          "zone": 6,
+          "training_load": 0.53817856
+        },
+        {
+          "type": "WORK",
+          "label": "281s@250w94rpm",
+          "duration_secs": 278,
+          "avg_power": 254,
+          "max_power": 375,
+          "avg_hr": 126,
+          "max_hr": 126,
+          "avg_cadence": 90.33093,
+          "zone": 6,
+          "training_load": 8.434183,
+          "decoupling": 7.439616
+        },
+        {
+          "type": "WORK",
+          "label": "282s@296w91rpm",
+          "duration_secs": 282,
+          "avg_power": 296,
+          "max_power": 469,
+          "avg_hr": 126,
+          "max_hr": 126,
+          "avg_cadence": 91.492905,
+          "zone": 7,
+          "training_load": 11.684214,
+          "decoupling": 0.48210025
+        },
+        {
+          "type": "WORK",
+          "label": "506s@225w91rpm",
+          "duration_secs": 506,
+          "avg_power": 225,
+          "max_power": 380,
+          "avg_hr": 126,
+          "max_hr": 126,
+          "avg_cadence": 91.13043,
+          "zone": 4,
+          "training_load": 12.597731
+        },
+        {
+          "type": "WORK",
+          "label": "281s@250w94rpm",
+          "duration_secs": 284,
+          "avg_power": 245,
+          "max_power": 529,
+          "avg_cadence": 97.51057,
+          "zone": 5,
+          "training_load": 8.215517
+        },
+        {
+          "type": "WORK",
+          "label": "452s@184w53rpm",
+          "duration_secs": 452,
+          "avg_power": 184,
+          "max_power": 658,
+          "avg_cadence": 53.28982,
+          "zone": 2,
+          "training_load": 14.649716
         }
       ]
     }
