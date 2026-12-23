@@ -1,83 +1,9 @@
 {
-  "generated_at": "2026-12-22T19:51:49.294718",
+  "generated_at": "2026-12-23T00:09:33.043315",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
   "activities": [
-    {
-      "activity_id": "i223099266",
-      "date": "2026-12-15",
-      "type": "VirtualRide",
-      "name": "Zwift - D\u00f9n Dash in Scotland",
-      "interval_summary": [
-        "1x 15s 278w",
-        "1x 6m58s 272w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 427,
-          "avg_power": 143,
-          "max_power": 227,
-          "avg_hr": 115,
-          "max_hr": 146,
-          "avg_cadence": 87.681496,
-          "zone": 1,
-          "training_load": 4.8483605,
-          "decoupling": -31.786448
-        },
-        {
-          "type": "WORK",
-          "label": "15s@278w87rpm",
-          "duration_secs": 15,
-          "avg_power": 278,
-          "max_power": 358,
-          "avg_hr": 146,
-          "max_hr": 147,
-          "avg_cadence": 87.2,
-          "zone": 7,
-          "training_load": 0.3295555,
-          "decoupling": 13.482031
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 566,
-          "avg_power": 207,
-          "max_power": 346,
-          "avg_hr": 143,
-          "max_hr": 149,
-          "avg_cadence": 86.96996,
-          "zone": 3,
-          "training_load": 11.868778,
-          "decoupling": 2.1904938
-        },
-        {
-          "type": "WORK",
-          "label": "418s@272w87rpm",
-          "duration_secs": 418,
-          "avg_power": 272,
-          "max_power": 369,
-          "avg_hr": 162,
-          "max_hr": 172,
-          "avg_cadence": 87.066986,
-          "zone": 7,
-          "training_load": 14.428857,
-          "decoupling": -1.1316054
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 353,
-          "avg_power": 117,
-          "max_power": 287,
-          "avg_hr": 129,
-          "max_hr": 171,
-          "avg_cadence": 82.14164,
-          "zone": 1,
-          "training_load": 3.2743928,
-          "decoupling": -40.682224
-        }
-      ]
-    },
     {
       "activity_id": "i223763798",
       "date": "2026-12-16",
